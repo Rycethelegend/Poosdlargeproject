@@ -81,8 +81,8 @@ final Map<String, JokerEffect> jokerEffects = {
   'dog': JokerEffect(
     onHand: (ctx) => Effect(mult: _catCount(ctx, 'dog') > 0 ? 6 : 2),
   ),
-  'mouse': JokerEffect(
-    onHand: (ctx) => Effect(mult: _catCount(ctx, 'mouse') > 0 ? -4 : 8),
+  'fatrat': JokerEffect(
+    onHand: (ctx) => Effect(mult: _catCount(ctx, 'fatrat') > 0 ? -4 : 8),
   ),
   // 25% each: -2 mult, nothing, +3 mult, +8 mult. Not rolled in the preview.
   'dice': JokerEffect(

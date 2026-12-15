@@ -65,8 +65,8 @@ export const JOKER_EFFECTS: Record<string, JokerEffect> = {
     dog: {
         onHand: (ctx) => ({ mult: catCount(ctx, 'dog') > 0 ? 6 : 2 }),
     },
-    mouse: {
-        onHand: (ctx) => ({ mult: catCount(ctx, 'mouse') > 0 ? -4 : 8 }),
+    fatrat: {
+        onHand: (ctx) => ({ mult: catCount(ctx, 'fatrat') > 0 ? -4 : 8 }),
     },
     dice: {
         // 25% each: -2 mult, nothing, +3 mult, +8 mult. Not rolled in the preview.
